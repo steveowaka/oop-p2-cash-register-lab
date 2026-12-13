@@ -1,3 +1,6 @@
+
+![test screenshot](<Screenshot From 2026-12-13 14-02-26.png>)
+
 # Object Oriented Programming (OOP) Part 2 - Cash Register Lab
 
 Now that we’ve discussed more about object oriented design philosophies and techniques like decorators we will be looking at building more complex objects. In this case we will be building a cash register object to simulate different functions of a cash register for an e-commerce site. 
